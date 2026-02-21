@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin Recipes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Odin Recipes</h1>
+            <p class="site-subtitle">A simple personal recipe collection built with HTML & CSS.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="category" aria-labelledby="appetizer">
+            <h2 class="category__title" id="appetizer">Appetizer</h2>
+            <ul class="recipe-grid">
+                <li class="card">
+                    <a href="recipes/french-fries.html" class="card__link">
+                        <img src="images/french-fries.png" alt="French Fries" class="card__image">
+                        <span class="card__title">French Fries</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+        <section class="category" aria-labelledby="main-course">
+            <h2 class="category__title" id="main-course">Main Course</h2>
+            <ul class="recipe-grid">
+                <li class="card">
+                    <a href="recipes/fried-rice.html" class="card__link">
+                        <img src="images/fried-rice.png" alt="Fried Rice" class="card__image">
+                        <span class="card__title">Fried Rice</span>
+                    </a>
+                </li>
+                <li class="card">
+                    <a href="recipes/fried-chicken.html" class="card__link">
+                        <img src="images/fried-chicken.png" alt="Fried Chicken" class="card__image">
+                        <span class="card__title">Fried Chicken</span>
+                    </a>
+                </li>
+                <li class="card">
+                    <a href="recipes/cheese-scrambled-egg.html" class="card__link">
+                        <img src="images/cheese-scrambled-egg.png" alt="Cheese Scrambled Egg" class="card__image">
+                        <span class="card__title">Cheese Scrambled Egg</span>
+                    </a>
+                </li>
+                <li class="card">
+                    <a href="recipes/spanish-omelette.html" class="card__link">
+                        <img src="images/spanish-omelette.png" alt="Spanish Omelette" class="card__image">
+                        <span class="card__title">Spanish Omelette</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="category" aria-labelledby="dessert">
+            <h2 class="category__title" id="dessert">Dessert</h2>
+            <ul class="recipe-grid">
+                <li class="card">
+                    <a href="recipes/choco-cake.html" class="card__link">
+                        <img src="images/choco-cake.png" alt="Chocolate Cake" class="card__image">
+                        <span class="card__title">Chocolate Cake</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+<footer class="site-footer">
+    <div class="container">
+        <small>Built as part of The Odin Project</small>
+    </div>
+</footer>
+</body>
+</html>
